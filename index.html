@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Archive Access</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ==========================
+BOOT SCREEN
+========================== -->
+
+<div id="bootScreen">
+
+    <div id="terminal">
+
+        <div id="line1" class="terminal-line"></div>
+
+        <div id="line2" class="terminal-line"></div>
+
+        <div id="line3" class="terminal-line"></div>
+
+        <div id="line4" class="terminal-line success"></div>
+
+    </div>
+
+</div>
+
+<!-- ==========================
+ARCHIVE
+========================== -->
+
+<div id="archiveScreen" class="hidden">
+
+    <div id="monitor">
+
+        <img
+        src="images/desktop.png"
+        id="desktopImage"
+        draggable="false"
+        alt="Archive Desktop">
+
+        <img
+        src="images/rescuefolder.png"
+        id="folderImage"
+        draggable="false"
+        alt="Rescue Folder">
+
+        <div id="crt"></div>
+
+    </div>
+
+</div>
+
+<!-- ==========================
+CUSTOM CURSOR
+========================== -->
+
+<div id="cursor">
+
+<svg
+width="22"
+height="32"
+viewBox="0 0 22 32"
+xmlns="http://www.w3.org/2000/svg">
+
+<path
+fill="#ffffff"
+stroke="#000000"
+stroke-width="1"
+d="M2 2L2 28L8 21L12 30L16 28L12 20L20 20Z"/>
+
+</svg>
+
+</div>
+
+<!-- ==========================
+POPUP
+========================== -->
+
+<div id="popup" class="hidden">
+
+<div class="popup-window">
+
+<div class="popup-header">
+
+기록 열람
+
+</div>
+
+<div class="popup-body">
+
+<p>
+
+이 기록에는
+
+불안감을 유발할 수 있는 장면 및
+
+민감한 내용이 포함되어 있습니다.
+
+</p>
+
+<p>
+
+계속하시겠습니까?
+
+</p>
+
+</div>
+
+<div class="popup-buttons">
+
+<button id="yesButton">
+
+예
+
+</button>
+
+<button id="noButton">
+
+아니오
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ==========================
+GLITCH LAYER
+========================== -->
+
+<div id="glitchOverlay"></div>
+
+<!-- ==========================
+SOUND
+========================== -->
+
+<audio
+id="bootSound"
+preload="auto">
+
+<source
+src="sounds/boot.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<audio
+id="clickSound"
+preload="auto">
+
+<source
+src="sounds/click.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<audio
+id="glitchSound"
+preload="auto">
+
+<source
+src="sounds/glitch.mp3"
+type="audio/mpeg">
+
+</audio>
+
+<!-- ==========================
+LOADING FLASH
+========================== -->
+
+<div id="flash"></div>
+
+<!-- ==========================
+BACKGROUND NOISE
+========================== -->
+
+<div id="noise"></div>
+
+<!-- ==========================
+STATUS
+========================== -->
+
+<div id="statusBar">
+
+<div class="status-left">
+
+ARCHIVE TERMINAL
+
+</div>
+
+<div class="status-right">
+
+CONNECTED
+
+</div>
+
+</div>
+
+<!-- ==========================
+VERSION
+========================== -->
+
+<div id="version">
+
+BUILD 2.7.4
+
+</div>
+
+<!-- ==========================
+SCRIPT
+========================== -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
